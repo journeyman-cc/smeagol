@@ -242,7 +242,7 @@
 ;; ExplanationPart is a protocol for ensuring that everything which may form part of a
 ;; problem explanation can be formatted into hiccup, so that it can be converted by
 ;; hiccup into HTML. The reason for using Hiccup rather than Selmer is that in
-;; sanity check I don't want to be dependent on the existance of templates.
+;; sanity check I don't want to be dependent on the existence of templates.
 ;; (Also, I personally like Hiccup better, although I know it's too geeky for most
 ;; people)
 (defprotocol ExplanationPart
